@@ -259,7 +259,7 @@ if st.button("📄 Download Report"):
 #  Usage Tip:
 #     Adjust sliders → check recommended materials → download report
 
-# Author: [Muhammad Umer Arshad Ansari ,Muhammad Izhaan , Mustafa ]
+# Author: [Muhammad Umer Arshad Ansari , Muhammad Izhaan , Mustafa ]
 # Date: 27,September,2025
 # =========================================================
 # """
